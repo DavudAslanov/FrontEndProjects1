@@ -1,6 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { productAddAction, productDelete } from "./tools/actions/productAction";
+import { productAddAction, productFind} from "./tools/actions/productAction";
 import configureStore from "./tools/store/configureStore";
 import "./index.css";
 import "../node_modules/bootstrap/dist/css/bootstrap.min.css";
@@ -38,9 +38,9 @@ store.dispatch(
     category: "Chocolate pastries",
   }),
 );
-// store.dispatch(productFind(1));
+store.dispatch(productFind(1));
 // store.dispatch(productFilter("Chocolate pastries"));
-store.dispatch(productDelete(1));
+// store.dispatch(productDelete(1));
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>

@@ -10,7 +10,7 @@ export const productReducer = (state = initialState, action) => {
       return productFind;
 
     case "FILTER_PRODUCT":
-      constcategoryFilter = state.filter((p) => p.product == action.product);
+      const productFilter = state.filter((p) => p.product == action.product);
       return productFilter;
 
     case "DELETE_PRODUCT":
